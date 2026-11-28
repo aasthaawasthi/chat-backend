@@ -1,11 +1,9 @@
 # Dependencies and build output
 node_modules/
 dist/
-package-lock.json
 
 # Secrets (.env.example is meant to be committed)
 .env
-.env.example
 serviceAccountKey.json
 *-firebase-adminsdk-*.json
 
